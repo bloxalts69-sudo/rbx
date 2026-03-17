@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\Syed\\Downloads\\lilith_rbx_external(1)\\build\\inters\\fflags.obj",
+            "outputs": [
+                "C:\\Users\\Syed\\Downloads\\lilith_rbx_external(1)\\build\\inters\\fflags.h_AED999C677971002.ifc.dt.module.json",
+                "C:\\Users\\Syed\\Downloads\\lilith_rbx_external(1)\\build\\inters\\fflags.h_AED999C677971002.ifc.dt.d.json",
+                "C:\\Users\\Syed\\Downloads\\lilith_rbx_external(1)\\build\\inters\\fflags.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\Syed\\Downloads\\lilith_rbx_external(1)\\src\\misc\\fflags.h",
+                    "source-path": "c:\\users\\syed\\downloads\\lilith_rbx_external(1)\\src\\misc\\fflags.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

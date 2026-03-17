@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\Syed\\Desktop\\lilith_rbx_external(1)\\build\\inters\\fflags.h.obj",
+            "outputs": [
+                "C:\\Users\\Syed\\Desktop\\lilith_rbx_external(1)\\build\\inters\\vc143.pdb",
+                "C:\\Users\\Syed\\Desktop\\lilith_rbx_external(1)\\build\\inters\\",
+                "C:\\Users\\Syed\\Desktop\\lilith_rbx_external(1)\\build\\inters\\fflags.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "src\\misc\\fflags.h",
+                    "source-path": "c:\\users\\syed\\desktop\\lilith_rbx_external(1)\\src\\misc\\fflags.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
